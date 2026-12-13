@@ -1,0 +1,4 @@
+index.sebelum-*.html
+__pycache__/
+*.webm
+*.mp4
